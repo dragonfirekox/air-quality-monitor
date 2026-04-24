@@ -1,0 +1,16 @@
+PROJECT_NAME           = "Monitor Jakości Powietrza"
+PROJECT_VERSION        = "1.0"
+PROJECT_BRIEF          = "Aplikacja monitorująca jakość powietrza w Polsce – projekt JPO 2025/2026"
+OUTPUT_DIRECTORY       = ./docs
+INPUT                  = ./src
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = html
+QUIET                  = YES
+WARNINGS               = YES
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = YES
+OPTIMIZE_OUTPUT_FOR_C  = NO
